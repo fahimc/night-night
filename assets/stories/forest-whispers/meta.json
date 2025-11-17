@@ -1,0 +1,11 @@
+{
+  "title": "Forest Whispers",
+  "subtitle": "Listen to pines and distant owls",
+  "duration": "18 min",
+  "category": "Nature",
+  "narrator": "Noah Wilder",
+  "tone": "#1f4a34",
+  "accent": "#8fd1a4",
+  "coverUri": "https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1200&q=80",
+  "audioUri": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3"
+}
