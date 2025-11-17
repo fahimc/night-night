@@ -1,0 +1,11 @@
+{
+  "title": "Starlight Tales",
+  "subtitle": "Gentle stories for little dreamers",
+  "duration": "12 min",
+  "category": "Kids",
+  "narrator": "Luna",
+  "tone": "#b078ff",
+  "accent": "#f2d3ff",
+  "coverUri": "https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=1200&q=80",
+  "audioUri": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3"
+}
